@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar Malam GP — Lantern Kart Cup</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #141b3d;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  canvas {
+    display: block;
+    /* Keep the 16:10 stage inside any window, letterboxed by the night sky. */
+    width: min(100vw, 160vh);
+    height: min(100vh, 62.5vw);
+    touch-action: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<!-- Classic scripts in dependency order; everything is local, no network. -->
+<script src="src/config.js"></script>
+<script src="src/track.js"></script>
+<script src="src/karts.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/items.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/race.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
